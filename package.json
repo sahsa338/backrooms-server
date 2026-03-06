@@ -1,0 +1,14 @@
+{
+  "name": "backrooms-server",
+  "version": "1.0.0",
+  "description": "Бэкрумс — WebSocket сервер",
+  "main": "server-socketio.js",
+  "scripts": {
+    "start": "node server-socketio.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.16.0"
+  },
+  "engines": { "node": ">=18" }
+}
